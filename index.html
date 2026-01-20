@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>Padronanza: Generador de contraseñas</title>
+	<link rel="icon" href="Padronanza Icon.png">
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100&display=swap" rel="stylesheet">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+	<header>
+		<nav class="nav">
+			<div class="logo" id="logo">
+				<a href="https://padronanza-portfolioweb.netlify.app" target="_blank">
+					<img src="Padronanza Icon.png" alt="Padronanza Icon">
+				</a>
+			</div>
+			<div class="idioma">
+				<a href="https://padronanza-passwordgenerator.netlify.app">
+					<div class="ru" id="ru">
+						<img src="gb.png">
+					</div>
+				</a>
+			</div>
+			<div class="contenedor">
+				<div class="boton">
+					<button>Generar</button>
+				</div>
+				<div class="lenght">
+					<input type="range" id="myRange" min="1" max="100" step="1" value="12" class="slider"></input>
+					<p class="display-pw-size">Tamaño de la contraseña: <span id="value">12</span></p>
+				</div>
+				<div class="generator">
+					<input readonly cols="60" rows="1" placeholder="Generador" id="generated"></input>
+					<i class="fas fa-copy"></i>
+				</div>
+				<div class="menu">
+				<h1>Evita ser victima de un <span>hackeo</span></h1>
+				<h3><br>Si no cuentas con estas caracteristicas en tus contraseñas:
+					Numeros - Mayusculas y Minusculas - Caracteres Especiales - 12 o más caracteres</br>
+					<br>La seguridad de tu cuenta es baja. Pero no te preocupes, podras 
+					crear contraseñas muy seguras aqui.</br></h3>
+				</div>
+			</div>
+		</nav>
+	</header>
+
+    <script src="script.js"></script>
+	<script src="https://kit.fontawesome.com/c8524fc5ad.js" crossorigin="anonymous"></script>
+</body>
+</html>
